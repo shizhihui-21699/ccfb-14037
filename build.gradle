@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.hrsystem'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // ICU4J: locale-independent UAX #44 full case folding + UTS #46 IDNA.
+    // JDK 自带的 String.toLowerCase(Locale.ROOT) 只做简单大小写映射，
+    // 不会把 ß 折叠成 ss，也不提供 IDNA2008/UTS46 实现，因此必须引入。
+    implementation 'com.ibm.icu:icu4j:75.1'
+
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        exceptionFormat = 'full'
+    }
+}
