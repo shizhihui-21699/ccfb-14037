@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.identity.EmailCanonicalizerTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-27T18:26:08.493Z" hostname="192.168.1.161" time="0.008">
+  <properties/>
+  <testcase name="quotedLocalPartWithAtSignSplitsOnLastAt()" classname="com.example.identity.EmailCanonicalizerTest" time="0.001"/>
+  <testcase name="combiningAccentsAreUnified()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="trailingRootDotIsIgnored()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="domainSharpSUsesNonTransitionalUTS46()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="asciiCaseIsFolded()" classname="com.example.identity.EmailCanonicalizerTest" time="0.001"/>
+  <testcase name="idnDomainConvertsToALabel()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="originalIsPreservedForSending()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="germanSharpSFoldsToSS()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="dotlessAndDottedIStayDistinct()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="fullwidthIsNormalized()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="rejectsInvalidAddresses()" classname="com.example.identity.EmailCanonicalizerTest" time="0.001"/>
+  <testcase name="legacyTurkicAliasOnlyForLoginFallback()" classname="com.example.identity.EmailCanonicalizerTest" time="0.0"/>
+  <testcase name="foldingIsIndependentOfJvmDefaultLocale()" classname="com.example.identity.EmailCanonicalizerTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

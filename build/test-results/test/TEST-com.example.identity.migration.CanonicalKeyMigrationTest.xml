@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.identity.migration.CanonicalKeyMigrationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-27T18:26:08.502Z" hostname="192.168.1.161" time="0.004">
+  <properties/>
+  <testcase name="cleanDataProducesCleanReport()" classname="com.example.identity.migration.CanonicalKeyMigrationTest" time="0.001"/>
+  <testcase name="sentinelKeysCannotBeProducedByNormalInput()" classname="com.example.identity.migration.CanonicalKeyMigrationTest" time="0.001"/>
+  <testcase name="backfillWritesRealKeysAndSentinelsForConflicts()" classname="com.example.identity.migration.CanonicalKeyMigrationTest" time="0.0"/>
+  <testcase name="scanFindsConflictsUnparseableAndDrift()" classname="com.example.identity.migration.CanonicalKeyMigrationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

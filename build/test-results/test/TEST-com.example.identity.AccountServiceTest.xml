@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.identity.AccountServiceTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-27T18:26:08.462Z" hostname="192.168.1.161" time="0.03">
+  <properties/>
+  <testcase name="turkishUserLoginIsStableAcrossInputCase()" classname="com.example.identity.AccountServiceTest" time="0.011"/>
+  <testcase name="passwordResetSendsToStoredAddressNeverToSuppliedInput()" classname="com.example.identity.AccountServiceTest" time="0.001"/>
+  <testcase name="duplicateRegistrationViaCaseVariantIsRejected()" classname="com.example.identity.AccountServiceTest" time="0.0"/>
+  <testcase name="aliasFallbackCannotHijackAnotherAccount()" classname="com.example.identity.AccountServiceTest" time="0.001"/>
+  <testcase name="loginLookupIgnoresJvmLocale()" classname="com.example.identity.AccountServiceTest" time="0.0"/>
+  <testcase name="duplicateRegistrationViaUnicodeVariantsIsRejected()" classname="com.example.identity.AccountServiceTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
